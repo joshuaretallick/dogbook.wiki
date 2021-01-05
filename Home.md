@@ -1,1 +1,1 @@
-Welcome to the dogbook wiki!
+Welcome to the dogbook wiki! This is a log of how we built this app.
